@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sahar Abouzeid Links</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url("photo_2025-09-13_23-12-13.jpg") no-repeat center center/cover;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .card {
+      width: 220px;
+      height: 160px;
+      background: rgba(20, 20, 20, 0.6);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6), inset 0 0 20px rgba(255, 215, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.9), inset 0 0 40px rgba(255, 215, 0, 0.4);
+    }
+
+    .icon {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    /* النص بجولد نيون متحرك */
+    .card span {
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #FFD700, #fff5b0, #c5a200, #FFD700);
+      background-size: 300% 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: goldShine 4s linear infinite;
+      text-shadow: 0 0 10px rgba(255, 215, 0, 0.6), 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    @keyframes goldShine {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    a {
+      text-decoration: none;
+    }
+  </style>
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/2f3e5e8a2a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@sa7ar_abuzaid_10" target="_blank">
+      <div class="card">
+        <i class="fab fa-tiktok icon" style="color:#ff0050;"></i>
+        <span>TikTok</span>
+      </div>
+    </a>
+    
+    <!-- YouTube -->
+    <a href="https://www.youtube.com/channel/UCG-8vibjF-rSh_92pLLJ9uA" target="_blank">
+      <div class="card">
+        <i class="fab fa-youtube icon" style="color:#ff0000;"></i>
+        <span>YouTube</span>
+      </div>
+    </a>
+    
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/" target="_blank">
+      <div class="card">
+        <i class="fab fa-facebook icon" style="color:#1877f2;"></i>
+        <span>Facebook</span>
+      </div>
+    </a>
+
+  </div>
+</body>
+</html>
